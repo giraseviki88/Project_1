@@ -1,0 +1,83 @@
+2025-11-30 10:37:39 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\vikig\eclipse-workspace\Viki_Para_Auto\testngG.xml
+
+2025-11-30 10:37:49 INFO  TC_001:13 - Home page is Started
+2025-11-30 10:37:52 INFO  TC_001:16 - Register page is started
+2025-11-30 10:37:54 INFO  TC_001:31 - Register is End
+2025-11-30 11:12:55 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\vikig\eclipse-workspace\Viki_Para_Auto\testngDDT.xml
+
+2025-11-30 11:13:04 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:13:10 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:13:16 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:13:16 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:13:23 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:13:23 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:13:28 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:13:28 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:33:27 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\vikig\eclipse-workspace\Viki_Para_Auto\testngFinal.xml
+
+2025-11-30 11:33:35 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:33:41 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:33:47 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:33:47 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:33:52 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:33:52 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:33:59 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:33:59 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:34:38 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\vikig\eclipse-workspace\Viki_Para_Auto\testngFinal.xml
+
+2025-11-30 11:34:45 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:34:51 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:34:57 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:34:57 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:35:02 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:35:02 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:35:08 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:35:08 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:42:15 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\vikig\eclipse-workspace\Viki_Para_Auto\testngFinal.xml
+
+2025-11-30 11:42:24 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:42:30 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:42:36 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:42:36 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:42:42 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:42:42 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:42:48 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:42:48 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:43:20 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\vikig\eclipse-workspace\Viki_Para_Auto\testngFinal.xml
+
+2025-11-30 11:43:28 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:43:34 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:43:40 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:43:40 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:43:46 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:43:46 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:43:51 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:43:51 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:50:28 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\vikig\eclipse-workspace\Viki_Para_Auto\testngFinal.xml
+
+2025-11-30 11:50:36 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:51:08 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:51:14 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:51:14 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:51:20 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:51:20 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:51:26 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:51:26 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:53:55 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\vikig\eclipse-workspace\Viki_Para_Auto\testngFinal.xml
+
+2025-11-30 11:54:03 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:54:09 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:54:15 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:54:15 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:54:21 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:54:21 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***
+2025-11-30 11:54:27 INFO  TC_003_LoginDDT:71 - ** Finished TC_003_LoginDDT ***
+2025-11-30 11:54:27 INFO  TC_003_LoginDDT:25 - ** Starting TC_003_LoginDDT ***

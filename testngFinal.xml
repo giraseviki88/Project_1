@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--<suite name="Suite" parallel="classes"> -->
+<suite name="Suite">
+<listeners>
+<listener class-name="utiels.ExtentReportManager"></listener>
+</listeners>
+  <test thread-count="5" name="Test">
+  <!--<groups>
+  <run>
+  <include name="sanity"></include>
+  </run>
+  </groups> -->
+  
+    <classes>
+      <!-- <class name="testCases.TC_001"/>
+      <class name="testCases.TC_002"/>-->
+      <class name="testCases.TC_003_LoginDDT"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
